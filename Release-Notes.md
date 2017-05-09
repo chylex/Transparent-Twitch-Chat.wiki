@@ -7,7 +7,7 @@
 
 ### Release 1.0.3 (May 8, 2017)
 - Added workarounds for BTTV and FFZ addons
-- Swapped header opacity option with a 'Hide Chat Header' toggle
+- Added option to hide chat header and removed option for header opacity
 - Fixed streamer info position with chat on the left side
 - Fixed broken 100% background opacity
 
