@@ -1,0 +1,29 @@
+### Release 1.0.4 (May 9, 2017)
+- Added an option to enable gray theme
+- Fixed issues with BTTV and FFZ addons in chat replay
+- Fixed badge hiding not working with FFZ
+- Made conversation menu button transparent
+- Tweaked settings modal opacity
+
+### Release 1.0.3 (May 8, 2017)
+- Added workarounds for BTTV and FFZ addons
+- Swapped header opacity option with a 'Hide Chat Header' toggle
+- Fixed streamer info position with chat on the left side
+- Fixed broken 100% background opacity
+
+### Release 1.0.2 (May 8, 2017)
+- Fixed text styling in cheer notifications and menus-
+- Fixed colors of announcements in chat
+- Tweak position of the settings button
+
+### Release 1.0.1 (May 7, 2017)
+- Fixed transparent elements not working in certain browsers
+
+### Release 1.0 (May 7, 2017)
+- First official release!
+- Added option to change chat width, and move chat to the left side
+- Added options to change chat, header, and badge opacity
+- Added options to hide individual badges
+- Tweaked usernames to be brighter
+- Hid chat replay header
+- Fixed Twitch bug where scrollbars appear with every new message
