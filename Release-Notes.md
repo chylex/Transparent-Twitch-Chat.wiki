@@ -1,6 +1,7 @@
 ### Release 1.0.5 (May 11, 2017)
 - Added a global switch to turn the script on/off without reloading the page
-- Fixed a couple visual issues
+- Fixed empty space above chat
+- Fixed live status position
 
 ### Release 1.0.4 (May 9, 2017)
 - Added an option to enable gray theme
