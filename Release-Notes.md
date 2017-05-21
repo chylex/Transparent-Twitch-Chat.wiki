@@ -1,3 +1,6 @@
+### Release 1.0.6 (May 21, 2017)
+- Added an option to disable smooth text shadow for better performance
+
 ### Release 1.0.5 (May 11, 2017)
 - Added a global switch to turn the script on/off without reloading the page
 - Fixed empty space above chat
