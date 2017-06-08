@@ -1,3 +1,9 @@
+### Release 1.0.7 (June 8, 2017)
+- Transparent chat can now be turned off without affecting other features (such as chat width, theme, and badge settings)
+- Fixed the settings dialog after Twitch updated the website styles
+- Fixed smooth text shadow requiring a reload to update usernames
+- Smooth text shadow option is now disabled by default
+
 ### Release 1.0.6 (May 21, 2017)
 - Added an option to disable smooth text shadow for better performance
 
