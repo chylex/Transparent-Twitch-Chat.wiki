@@ -1,3 +1,6 @@
+### Release 1.0.8 (August 1, 2017)
+- Fixed minor visual issues after recent Twitch updates
+
 ### Release 1.0.7 (June 8, 2017)
 - Transparent chat can now be turned off without affecting other features (such as chat width, theme, and badge settings)
 - Fixed the settings dialog after Twitch updated the website styles
