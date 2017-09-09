@@ -1,3 +1,9 @@
+### Release 1.0.9 (September 9, 2017)
+- Added an option to hide conversations, which also expands videos to full height
+- Added support for chat on uploaded videos
+- Chat header is no longer shown on hover
+- Fixed several issues with gray theme (left border, header shadow, input box transparency)
+
 ### Release 1.0.8 (August 1, 2017)
 - Fixed minor visual issues after recent Twitch updates
 
