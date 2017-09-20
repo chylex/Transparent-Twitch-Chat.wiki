@@ -1,3 +1,7 @@
+### Release 1.0.10 (September 20, 2017)
+- Added support for the new VOD chat
+- Added an option to hide timestamps
+
 ### Release 1.0.9 (September 9, 2017)
 - Added an option to hide conversations, which also expands videos to full height
 - Added support for chat on uploaded videos
