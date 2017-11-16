@@ -1,7 +1,7 @@
 ### Release 1.1.0 (November 16, 2017)
 - Rewritten to work on the new Twitch site
 - Fixed settings button appearing above other dialogs
-- Caution: This update may not work well with BTTV/FFZ
+- Caution: This update may not work well with BTTV/FFZ, and increased username brightness is broken
 
 ### Release 1.0.10 (September 20, 2017)
 - Added support for the new VOD chat
