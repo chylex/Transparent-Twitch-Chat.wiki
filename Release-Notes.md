@@ -1,3 +1,9 @@
+### Release 1.1.1 (November 29, 2017)
+- Fixed live chat after Twitch broke things again
+- Fixed several visual issues Twitch broke in the meantime too
+- Fixed ugly VOD scrollbars in Firefox to only appear when you attempt to scroll
+- Moved settings button in VODs to the bottom
+
 ### Release 1.1.0 (November 16, 2017)
 - Rewritten to work on the new Twitch site
 - Fixed settings button appearing above other dialogs
