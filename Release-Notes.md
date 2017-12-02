@@ -1,6 +1,10 @@
+### Release 1.1.2 (December 2, 2017)
+- What the hell are you doing, Twitch
+- Fixed VOD chat header being hidden only with gray theme on
+
 ### Release 1.1.1 (November 29, 2017)
 - Fixed live chat after Twitch broke things again
-- Fixed several visual issues Twitch broke in the meantime (gray theme missing some colors, messed up VOD chat header)
+- Fixed several visual issues Twitch broke in the meantime (gray theme missing some colors, hide messed up VOD chat header)
 - Fixed a few visual issues Twitch didn't break
 - Fixed ugly VOD scrollbars in Firefox to only appear when you attempt to scroll
 - Moved settings button in VODs to the bottom
