@@ -1,3 +1,7 @@
+### Release 1.1.3 (December 20, 2017)
+- Fixed text shadow on pings (mentions)
+- Twitch plz stop messing with the chat input box and breaking gray theme :X
+
 ### Release 1.1.2 (December 2, 2017)
 - What the hell are you doing, Twitch
 - Fixed VOD chat header being hidden only with gray theme on
