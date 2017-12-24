@@ -1,3 +1,7 @@
+### Release 1.1.4 (December 24, 2017)
+- Monthly unborking
+- Fixed 'Live' status position when transparent chat is disabled
+
 ### Release 1.1.3 (December 20, 2017)
 - Fixed text shadow on pings (mentions)
 - Twitch plz stop messing with the chat input box and breaking gray theme :X
