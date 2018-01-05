@@ -1,3 +1,7 @@
+### Release 1.1.5 (January 5, 2017)
+- Fortnightly unborking
+- Cleaned up and minified parts of the script
+
 ### Release 1.1.4 (December 24, 2017)
 - Monthly unborking
 - Fixed 'Live' status position when transparent chat is disabled
