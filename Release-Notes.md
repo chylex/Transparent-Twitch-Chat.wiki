@@ -1,3 +1,7 @@
+### Release 1.1.7 (February 10, 2017)
+- Monthly unborking
+- Added homepage and support URLs into the script, for addons that support them and include these links in the script list UI
+
 ### Release 1.1.6 (February 1, 2017)
 - Added an option to hide chat input (PR [#14](https://github.com/chylex/Transparent-Twitch-Chat/pull/14) by [Dullson](https://github.com/Dullson))
 - Added an option to hide pinned cheer
