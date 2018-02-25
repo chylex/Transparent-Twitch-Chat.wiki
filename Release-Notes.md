@@ -1,5 +1,5 @@
 ### Release 1.1.8 (February 25, 2017)
-- Fixed transparency of the new chat header (PR [#16](https://github.com/chylex/Transparent-Twitch-Chat/pull/16) by [Dullson](https://github.com/Dullson)), and width of the Rooms drop-down
+- Fixed transparency of new chat header (PR [#16](https://github.com/chylex/Transparent-Twitch-Chat/pull/16) by [Dullson](https://github.com/Dullson)), and width of Rooms drop-down
 - Fixed transparent backgrounds and borders to match Twitch colors
 - Redesigned gray theme to be darker, and fixed inconsistencies with the input box and Whispers button
 - Whispers button is no longer transparent outside theatre mode
