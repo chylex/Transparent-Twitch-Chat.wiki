@@ -2,6 +2,7 @@
 - Fixed transparency of new chat header (PR [#16](https://github.com/chylex/Transparent-Twitch-Chat/pull/16) by [Dullson](https://github.com/Dullson)), and width of Rooms drop-down
 - Fixed transparent backgrounds and borders to match Twitch colors
 - Redesigned gray theme to be darker, and fixed inconsistencies with the input box and Whispers button
+- Renamed `Hide Conversations` to `Hide Whispers`
 - Whispers button is no longer transparent outside theatre mode
 - Whispers button now has a minimum opacity to prevent it from completely disappearing (use `Hide Whispers` for that instead)
 
