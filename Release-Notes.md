@@ -1,4 +1,10 @@
-### Release 1.1.8 (February 25, 2017)
+### Release 1.2 (March 17, 2018)
+- Added chat text filter option
+  - The filter is a comma-separated list of words that are matched against words in the chat message
+  - Use `*` as a wildcard to match a part of a word (`abc*` will match `abc`, `abcde`, `abcabc`, but not `zabc`)
+- Weekly top cheers are now hidden if `Hide Pinned Cheer` is enabled
+
+### Release 1.1.8 (February 25, 2018)
 - Fixed transparency of new chat header (PR [#16](https://github.com/chylex/Transparent-Twitch-Chat/pull/16) by [Dullson](https://github.com/Dullson)), and width of Rooms drop-down
 - Fixed transparent backgrounds and borders to match Twitch colors
 - Redesigned gray theme to be darker, and fixed inconsistencies with the input box and Whispers button
@@ -6,15 +12,15 @@
 - Whispers button is no longer transparent outside theatre mode
 - Whispers button now has a minimum opacity to prevent it from completely disappearing (use `Hide Whispers` for that instead)
 
-### Release 1.1.7 (February 10, 2017)
+### Release 1.1.7 (February 10, 2018)
 - Monthly unborking
 - Added homepage and support URLs into the script, for addons that support them and include these links in the script list UI
 
-### Release 1.1.6 (February 1, 2017)
+### Release 1.1.6 (February 1, 2018)
 - Added an option to hide chat input (PR [#14](https://github.com/chylex/Transparent-Twitch-Chat/pull/14) by [Dullson](https://github.com/Dullson))
 - Added an option to hide pinned cheer
 
-### Release 1.1.5 (January 5, 2017)
+### Release 1.1.5 (January 5, 2018)
 - Fortnightly unborking
 - Cleaned up and minified parts of the script
 
