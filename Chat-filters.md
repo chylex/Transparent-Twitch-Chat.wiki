@@ -1,4 +1,6 @@
-Chat filter is a comma-separated list of words that are matched against words in each chat message. A word is a case-insensitive sequence of latin letters and numbers. Use `*` as a wildcard.
+Chat filter is a comma-separated list of words that are matched against words in each message. A word is a case-insensitive sequence of latin letters and numbers. Use `*` as a wildcard.
+
+Note that matching messages will only be hidden in theatre mode.
 
 * `abc, def`
   * Matches any message which contains the individual word `abc` or `def`
