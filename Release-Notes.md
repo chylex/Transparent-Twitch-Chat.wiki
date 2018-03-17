@@ -2,7 +2,7 @@
 - Fixed not matching chat filter words if there are special characters around them
 
 ### Release 1.2 (March 17, 2018)
-- Added [chat text filter](https://github.com/chylex/Transparent-Twitch-Chat/wiki/Chat-filters) option
+- Added [chat text filter](https://github.com/chylex/Transparent-Twitch-Chat/wiki/Chat-Filters) option
   - The filter is a comma-separated list of words that are matched against words in the chat message
   - Use `*` as a wildcard to match a part of a word (`abc*` will match `abc`, `abcde`, `abcabc`, but not `zabc`)
 - Weekly top cheers are now hidden if `Hide Pinned Cheer` is enabled
