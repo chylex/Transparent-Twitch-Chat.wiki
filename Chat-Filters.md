@@ -17,3 +17,6 @@ Note that matching messages will only be hidden in theatre mode.
   * Matches any message which contains the sequence of words `two words`
   * Will match `two words`, `two ​ words`, `Two ​ ​ Words`
   * Will not match `twowords`, `words two`
+* `!!!`
+  * Matches any message which contains `!!!`
+  * Since special characters are not part of a word, this will match `!!!` surrounded by other special characters, such as `!!!!` or `??!!!??`
