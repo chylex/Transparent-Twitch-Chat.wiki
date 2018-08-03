@@ -1,3 +1,10 @@
+### Release 1.3 (July 3, 2018)
+- Fixed broken `Hide Chat Input` option in livestreams
+- Fixed wrong spacing of player controls & stream info when the chat column is hidden, or when in fullscreen
+- Fixed collapse icon rotation when chat is on left side
+- Improved reliability of chat filters
+- Removed `Hide Timestamps` option as it's no longer necessary
+
 ### Release 1.2.0.1 (March 17, 2018)
 - Fixed not matching chat filter words if there are special characters around them
 
