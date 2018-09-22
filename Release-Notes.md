@@ -1,3 +1,7 @@
+### Release 1.3.1 (September 22, 2018)
+- Fixed player controls going under chat after a recent Twitch update
+- Fixed position of button that closes VOD suggestions
+
 ### Release 1.3 (July 3, 2018)
 - Fixed broken `Hide Chat Input` option in livestreams
 - Fixed wrong spacing of player controls & stream info when the chat column is hidden, or when in fullscreen
