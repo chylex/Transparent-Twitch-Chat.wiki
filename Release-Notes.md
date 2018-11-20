@@ -1,4 +1,4 @@
-### Release 1.3.2
+### Release 1.3.2 (November 20, 2018)
 - Fixed several things broken by a recent Twitch update
 
 ### Release 1.3.1 (September 22, 2018)
