@@ -1,3 +1,6 @@
+### Release 1.3.5 (March 3, 2019)
+- Fixes for Twitch changes again
+
 ### Release 1.3.4 (December 4, 2018)
 - Fixes for Twitch changes again
 
