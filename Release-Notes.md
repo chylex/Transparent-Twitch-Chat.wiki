@@ -3,6 +3,7 @@
   - Missing settings icon and broken settings dialog layout
   - Broken settings for chat width, chat on left side, hiding header/cheers/whispers
   - Broken player control layout
+- When in fullscreen and with hidden whispers, you can now hide player controls by moving your cursor all the way to the bottom
 - Removed unused styles after Twitch removed VOD chat and created their own gray theme
 
 ### Release 1.3.5 (March 3, 2019)
