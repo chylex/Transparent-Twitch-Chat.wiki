@@ -1,3 +1,10 @@
+### Release 1.4.0 (November 20, 2019)
+- Fixed many issues after a Twitch update
+  - Missing settings icon and broken settings dialog layout
+  - Broken settings for chat width, chat on left side, hiding header/cheers/whispers
+  - Broken player control layout
+- Removed unused styles after Twitch removed VOD chat and created their own gray theme
+
 ### Release 1.3.5 (March 3, 2019)
 - Fixes for Twitch changes again
 
