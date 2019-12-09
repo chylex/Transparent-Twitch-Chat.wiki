@@ -1,3 +1,6 @@
+### Release 1.4.1 (December 9, 2019)
+- Fixed bottom margin with whispers disabled after a Twitch update
+
 ### Release 1.4.0 (November 20, 2019)
 - Fixed many issues after a Twitch update
   - Missing settings icon and broken settings dialog layout
