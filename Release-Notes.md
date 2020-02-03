@@ -1,3 +1,7 @@
+### Release 1.4.2 (February 3, 2019)
+- Fixed hiding chat header after a Twitch update
+- Added options to hide some of the new-ish badges (VIP, sub gift, bit cheer, top gifter/cheerer)
+
 ### Release 1.4.1 (December 9, 2019)
 - Fixed bottom margin with whispers disabled after a Twitch update
 
