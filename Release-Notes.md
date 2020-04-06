@@ -1,3 +1,9 @@
+### Release 1.4.3 (April 6, 2020)
+- Added option to change player position
+- Added option to hide VOD timestamps again
+- Fixed left navigation panel flickering into foreground with chat on left side
+- Tweaks in settings dialog
+
 ### Release 1.4.2 (February 3, 2020)
 - Fixed hiding chat header after a Twitch update
 - Added options to hide some of the new-ish badges (VIP, sub gift, bit cheer, top gifter/cheerer)
