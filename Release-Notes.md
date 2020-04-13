@@ -1,3 +1,7 @@
+### Release 1.4.4 (April 13, 2020)
+- Added option to move player opposite of chat (center left with chat on the right, and vice versa)
+- Fixed left navigation panel flickering into foreground with chat on right side
+
 ### Release 1.4.3 (April 6, 2020)
 - Added option to change player position
 - Added option to hide VOD timestamps again
