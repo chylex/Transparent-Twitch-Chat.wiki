@@ -1,3 +1,6 @@
+### Release 1.4.5 (May 8, 2020)
+- Fixed player controls going behind chat after a recent Twitch update
+
 ### Release 1.4.4 (April 13, 2020)
 - Added option to move player opposite of chat (center left with chat on the right, and vice versa)
 - Fixed left navigation panel flickering into foreground with chat on right side
