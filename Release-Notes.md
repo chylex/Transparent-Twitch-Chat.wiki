@@ -1,3 +1,6 @@
+### Release 1.4.6 (May 15, 2020)
+- Fixed chat not being transparent & broken chat width after a recent Twitch update
+
 ### Release 1.4.5 (May 8, 2020)
 - Fixed player controls going behind chat after a recent Twitch update
 
