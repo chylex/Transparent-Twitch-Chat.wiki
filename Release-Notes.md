@@ -1,3 +1,7 @@
+### Release 1.4.7 (December 26, 2020)
+- Fixed scrollbar hiding not working in some versions of Firefox
+- Fixed VOD timestamp hiding not working in some versions of Twitch
+
 ### Release 1.4.6 (May 15, 2020)
 - Fixed chat not being transparent & broken chat width after a recent Twitch update
 
