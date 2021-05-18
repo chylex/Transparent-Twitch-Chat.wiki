@@ -1,3 +1,7 @@
+### Release 1.4.8 (May 18, 2021)
+- Fixed broken transparency after a recent Twitch update
+- Added transparency to highlighted messages
+
 ### Release 1.4.7 (December 26, 2020)
 - Fixed scrollbar hiding not working in some versions of Firefox
 - Fixed VOD timestamp hiding not working in some versions of Twitch
