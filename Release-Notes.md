@@ -1,3 +1,7 @@
+### Release 1.4.9 (April 27, 2022)
+- Fixed broken chat filters in live streams after a Twitch update
+- Fixed hiding Prime badge not working after a Twitch update
+
 ### Release 1.4.8 (May 18, 2021)
 - Fixed broken transparency after a recent Twitch update
 - Added transparency to highlighted messages
