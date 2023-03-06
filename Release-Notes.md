@@ -1,3 +1,10 @@
+### Release 1.5.0 (March 06, 2023)
+- Added possibility to set custom chat width
+- Increased chat width slider maximum value to 800px
+- Fixed hiding VOD timestamps after a Twitch update
+- Fixed hiding left border when chat is on the left side after a Twitch update
+- Fixed settings dialog design after a Twitch update
+
 ### Release 1.4.9 (April 27, 2022)
 - Fixed broken chat filters in live streams after a Twitch update
 - Fixed hiding Prime badge not working after a Twitch update
